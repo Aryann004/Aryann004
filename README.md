@@ -42,7 +42,7 @@
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,python,css,js,react,nodejs,dotnet,mysql,html,react,nextjs,fastapi,flutter,vercel,Django,wordpress,firebase,aws,linux,git,github&perline=6&theme=dark" alt="Technology Stack"/>
+  <img src="https://skillicons.dev/icons?i=java,c,python,css,js,react,nodejs,dotnet,mysql,html,react,nextjs,fastapi,flutter,vercel,wordpress,firebase,aws,linux,git,github&perline=6&theme=dark" alt="Technology Stack"/>
 </p>
 
 ---
@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aryann004&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Aryann004&theme=tokyonight&hide_border=true&v=2" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
